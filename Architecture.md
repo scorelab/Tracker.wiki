@@ -3,7 +3,7 @@
 ### GPS Unit 
 Sends GPS positions and other data to the Node.js application. 
 ### Admin Interface
-Interface for the system administrators. Assigning tracker IDs to trains and managing their running schedules are done with this.
+Interface for the system administrators for assigning tracker IDs to the vehicles. All the other administrative actions are done with this interface.
 ### Public Interface
 Interface for the general public. Consumes the RESTful service and maps data onto a map. Fetch data from RESTful service every 10 seconds.
 ### Node.js Application (RESTful Service) + MongoDB Stack
