@@ -1,3 +1,5 @@
+![Architecture](https://github.com/agentmilindu/Tracker/wiki/images/Architecture.png)
+
 ### GPS Unit 
 Sends GPS positions and other data to the Node.js application. 
 ### Admin Interface
