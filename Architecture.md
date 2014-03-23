@@ -1,7 +1,7 @@
 ![Architecture](https://github.com/agentmilindu/Tracker/wiki/images/Architecture.png)
 
 ### GPS Unit 
-Sends GPS positions and other data to the Node.js application. 
+Sends GPS positions and other data to the Node.js application. This could be an Android application or any other form of GPS device.
 ### Admin Interface
 Interface for the system administrators for assigning tracker IDs to the vehicles. All the other administrative actions are done with this interface.
 ### Public Interface
