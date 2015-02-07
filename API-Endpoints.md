@@ -1,0 +1,126 @@
+### Tracker data ###
+
+**GET /api/tracker/**
+
+Lists the details of all trackers
+
+**GET api/tracker/:id/**
+
+{ *idTracker* - Id of the tracker which the details are needed }
+
+Send the details of a tracker
+
+**POST /api/tracker/create** 
+
+ Inserts details of a tracker
+
+Sample payload for Insert
+
+```
+#!JavaScript
+
+{
+	"id": "TRK456789",
+	"status": 1,
+	"device" : {
+		"mac": "1gy6th78t8787tb87tb87"
+	}
+}
+```
+
+**POST /api/tracker/:idTracker/update**
+
+{ *idTracker* - Id of the tracker which to be updated }
+
+Update the details of a tracker
+
+Sample payload for update
+
+
+```
+#!JavaScript
+
+{
+	"status": 0,
+	"device" : {
+		"mac": "1gy6th78t8787tb87tb87"
+	}
+}
+```
+
+
+**GET /api/tracker/:idTracker/delete** 
+
+{ *idTracker* - Id of the tracker which to be deleted }
+
+Mark the given tracker an Inactive
+
+**GET api/tracker/locations**
+
+Send the current position of all the trackers
+
+eg: 
+
+```
+#!JavaScript
+
+[{
+	"id": "TRK456789",
+	"latitude": 8.675009,
+	"longitude": 81.510029
+	"status" : 
+},
+{
+	"id": "TRK456790",
+	"latitude": 9.675009,
+	"longitude": 91.510029
+	"status" : 
+},]
+```
+
+
+
+**GET api/tracker/:id/location**
+
+{ *id* - Id of the tracker which the location is needed }
+
+Send the current position of a tracker
+
+
+**GET api/tracker/locations/initial**
+
+Send the current path and the tracker details of all the tracker since the starting mark
+
+
+### Tracker data ###
+
+**GET api/tracker/location/data**
+
+Send all the tracker location data pushed to the server
+
+
+
+**POST api/tracker/location/data**
+
+Saves the sent location data as POST payload. Expects a JSON.
+
+eg:
+
+```
+#!JavaScript
+
+{
+	"id": "TRK456789",
+	"status": 1,
+	"timestamp": 56789724562546584,
+	"data": [
+		{
+			"latitude": 8.675009, 
+			"longitude": 81.510029, 
+			"direction": 45.510029,
+			"speed" : 30.00,
+			"timestamp": 56789724562546584
+		}, … //	More locations data objects
+          ]
+}
+```
