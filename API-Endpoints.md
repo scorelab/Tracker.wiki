@@ -124,3 +124,5 @@ eg:
           ]
 }
 ```
+
+ [postman collection](https://www.getpostman.com/collections/238b4a87775aeef9e7d5)
