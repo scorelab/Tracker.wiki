@@ -124,5 +124,5 @@ eg:
           ]
 }
 ```
-
+Save & Import the following collection to Postman REST client.
  [postman collection](https://www.getpostman.com/collections/238b4a87775aeef9e7d5)
