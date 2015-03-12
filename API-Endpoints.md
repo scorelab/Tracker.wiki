@@ -112,14 +112,14 @@ eg:
 {
 	"id": "TRK456789",
 	"status": 1,
-	"timestamp": 56789724562546584,
+	"timestamp": 1422955082989,
 	"data": [
 		{
 			"latitude": 8.675009, 
 			"longitude": 81.510029, 
 			"direction": 45.510029,
 			"speed" : 30.00,
-			"timestamp": 56789724562546584
+			"timestamp": 1422955082989
 		}, … //	More locations data objects
           ]
 }
