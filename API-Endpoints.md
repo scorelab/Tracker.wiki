@@ -4,7 +4,7 @@
 
 Lists the details of all trackers
 
-**GET api/tracker/id/**
+**GET api/tracker/:id/**
 
 { *idTracker* - Id of the tracker which the details are needed }
 
