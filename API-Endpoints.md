@@ -64,18 +64,36 @@ eg:
 ```
 #!JavaScript
 
-[{
-	"id": "TRK456789",
-	"latitude": 8.675009,
-	"longitude": 81.510029
-	"status" : 
-},
-{
-	"id": "TRK456790",
-	"latitude": 9.675009,
-	"longitude": 91.510029
-	"status" : 
-},]
+[
+    {
+        "_id": "TRK456790",
+        "timestamp": "2015-02-03T09:18:02.989Z",
+        "status": 1,
+        "path": [
+            {
+                "timestamp": 51422955082989,
+                "speed": 30,
+                "direction": 45.510029,
+                "longitude": 86.510029,
+                "latitude": 8.675009
+            }
+        ]
+    },
+    {
+        "_id": "TRK456799",
+        "timestamp": "2015-02-03T09:18:02.989Z",
+        "status": 1,
+        "path": [
+            {
+                "timestamp": 51422955082989,
+                "speed": 30,
+                "direction": 45.510029,
+                "longitude": 81.510029,
+                "latitude": 8.675009
+            }
+        ]
+    }
+]
 ```
 
 
